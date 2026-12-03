@@ -1,0 +1,37 @@
+{
+  "name": "spm-aidev-feedbackloop-backend",
+  "version": "1.0.0",
+  "description": "FeedbackLoop — Production AI Feedback & Drift Monitor. Backend API (26 endpoints) and web console. Zero runtime dependencies: node:http, node:sqlite, node:crypto only. Built by SPManchester Private Limited.",
+  "author": "SPManchester Private Limited <info@spmanchester.com> (https://www.spmanchester.com)",
+  "license": "MIT",
+  "homepage": "https://github.com/serviceprovidermanchester/spm-aidev-feedbackloop#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/serviceprovidermanchester/spm-aidev-feedbackloop.git"
+  },
+  "bugs": {
+    "url": "https://github.com/serviceprovidermanchester/spm-aidev-feedbackloop/issues"
+  },
+  "keywords": [
+    "ai-feedback",
+    "drift-detection",
+    "mlops",
+    "llmops",
+    "population-stability-index",
+    "psi",
+    "monitoring",
+    "nodejs",
+    "sqlite",
+    "spmanchester"
+  ],
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "type": "commonjs",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "seed": "node src/seed.js",
+    "check": "node --check src/server.js && node --check src/app.js && node --check src/db.js && node --check src/seed.js && node --check src/seed-data.js && node --check src/ai/engine.js"
+  }
+}

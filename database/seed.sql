@@ -1,0 +1,12 @@
+-- FeedbackLoop — seed summary (the executable seed lives in backend/src/seed.js
+-- and backend/src/seed-data.js, run idempotently on first server start).
+-- Showcase business: Cobalt Retail, Deansgate, Manchester (fictional).
+-- Owner: owner@cobaltretail.co.uk · Staff: team@cobaltretail.co.uk
+-- Features: Cobalt Assist — Support Chat / Order Tracking / Returns Helper.
+-- Windows: baseline week 2026-10-26..2026-11-01, current week 2026-11-02..2026-11-08.
+-- Traffic: 100 requests per window. Baseline categories 20/25/25/20/10
+-- (billing/delivery/account/product/other); current 40/20/15/15/10 — a
+-- billing surge. Seeded PSI = 0.2153 (moderate band).
+-- Feedback: 20 items per window (every 5th request). Baseline ratings sum
+-- 83 (mean 4.15, positive 0.8, flag 0.1); current ratings sum 66 (mean 3.3,
+-- positive 0.5, flag 0.3). One seeded snapshot raises 4 alerts.

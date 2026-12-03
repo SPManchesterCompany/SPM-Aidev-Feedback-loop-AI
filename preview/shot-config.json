@@ -1,0 +1,346 @@
+{
+ "accent": "#14B8A6",
+ "alerts": [
+  [
+   "high",
+   "rating_drop",
+   "Mean rating dropped by 0.85",
+   "open"
+  ],
+  [
+   "medium",
+   "drift_moderate",
+   "Moderate category drift (PSI 0.2153)",
+   "open"
+  ],
+  [
+   "medium",
+   "positive_rate_drop",
+   "Positive rate dropped by 0.3",
+   "open"
+  ],
+  [
+   "medium",
+   "flag_rate_spike",
+   "Flag rate rose by 0.2",
+   "open"
+  ]
+ ],
+ "bg": "#F5F5F4",
+ "business": "Cobalt Retail",
+ "corrections": [
+  [
+   "REQ-B091",
+   "other",
+   "2",
+   "unhelpful — assistant missed the point of the query",
+   "Correction: the query was about store opening hours; the assistant answered about delivery instead."
+  ],
+  [
+   "REQ-C071",
+   "account",
+   "2",
+   "unhelpful — assistant did not resolve the account change",
+   "Correction: email changes need the verification link flow, not a direct profile edit."
+  ],
+  [
+   "REQ-C076",
+   "product",
+   "2",
+   "incorrect_answer — assistant described the wrong product detail",
+   "Correction: the jacket is water-resistant, not waterproof, per the product specification."
+  ],
+  [
+   "REQ-C091",
+   "other",
+   "1",
+   "unhelpful — assistant missed the point of the query",
+   "Correction: the query was about store opening hours; the assistant answered about delivery instead."
+  ]
+ ],
+ "features": [
+  [
+   "Cobalt Assist — Support Chat",
+   "standard",
+   "68",
+   "14"
+  ],
+  [
+   "Cobalt Assist — Order Tracking",
+   "standard",
+   "66",
+   "12"
+  ],
+  [
+   "Cobalt Assist — Returns Helper",
+   "advanced",
+   "66",
+   "14"
+  ]
+ ],
+ "feedbackRows": [
+  [
+   "REQ-B001",
+   "baseline",
+   "billing",
+   "5 / 5",
+   "up",
+   "—",
+   "open"
+  ],
+  [
+   "REQ-B006",
+   "baseline",
+   "billing",
+   "5 / 5",
+   "up",
+   "—",
+   "open"
+  ],
+  [
+   "REQ-C021",
+   "current",
+   "billing",
+   "5 / 5",
+   "up",
+   "—",
+   "open"
+  ],
+  [
+   "REQ-C026",
+   "current",
+   "billing",
+   "4 / 5",
+   "up",
+   "—",
+   "open"
+  ],
+  [
+   "REQ-C071",
+   "current",
+   "account",
+   "2 / 5",
+   "—",
+   "flagged",
+   "open"
+  ],
+  [
+   "REQ-C091",
+   "current",
+   "other",
+   "1 / 5",
+   "—",
+   "flagged",
+   "open"
+  ]
+ ],
+ "header": "#134E4A",
+ "location": "Deansgate, Manchester",
+ "name": "FeedbackLoop",
+ "owner": "Amara Khan",
+ "perCategoryCurrent": [
+  [
+   "billing",
+   "8",
+   "4.625",
+   "1",
+   "0"
+  ],
+  [
+   "delivery",
+   "4",
+   "3.5",
+   "0.5",
+   "0"
+  ],
+  [
+   "account",
+   "3",
+   "2.6667",
+   "0",
+   "0.3333"
+  ],
+  [
+   "product",
+   "3",
+   "1.6667",
+   "0",
+   "1"
+  ],
+  [
+   "other",
+   "2",
+   "1",
+   "0",
+   "1"
+  ]
+ ],
+ "psiRows": [
+  [
+   "billing",
+   "20",
+   "40",
+   "0.20",
+   "0.40",
+   "+0.20",
+   "0.1386"
+  ],
+  [
+   "delivery",
+   "25",
+   "20",
+   "0.25",
+   "0.20",
+   "-0.05",
+   "0.0112"
+  ],
+  [
+   "account",
+   "25",
+   "15",
+   "0.25",
+   "0.15",
+   "-0.10",
+   "0.0511"
+  ],
+  [
+   "product",
+   "20",
+   "15",
+   "0.20",
+   "0.15",
+   "-0.05",
+   "0.0144"
+  ],
+  [
+   "other",
+   "10",
+   "10",
+   "0.10",
+   "0.10",
+   "0",
+   "0"
+  ]
+ ],
+ "quality": [
+  [
+   "Baseline week",
+   "20",
+   "4.15",
+   "0.8",
+   "0.1"
+  ],
+  [
+   "Current week",
+   "20",
+   "3.3",
+   "0.5",
+   "0.3"
+  ],
+  [
+   "Delta",
+   "—",
+   "-0.85",
+   "-0.3",
+   "+0.2"
+  ]
+ ],
+ "report": {
+  "summary": "Category PSI is 0.2153 (moderate band; billing share rose 0.20 -> 0.40 and contributes 0.1386 of the PSI total). Mean rating moved -0.85 (4.15 -> 3.3), positive rate -0.3, flag rate +0.2. Four alerts were raised from this snapshot.",
+  "title": "Drift report — baseline week vs current week"
+ },
+ "stats": {
+  "alertsOpen": 4,
+  "band": "moderate",
+  "feedback": 40,
+  "flagged": 8,
+  "psi": "0.2153",
+  "requests": 200
+ },
+ "tagline": "Watch quality and drift before users feel it",
+ "team": "Cobalt Retail AI Team",
+ "trafficBaseline": [
+  [
+   "REQ-B001",
+   "billing",
+   "standard",
+   "2026-10-26 09:00:00",
+   "420",
+   "answered"
+  ],
+  [
+   "REQ-B002",
+   "billing",
+   "standard",
+   "2026-10-27 10:00:00",
+   "457",
+   "answered"
+  ],
+  [
+   "REQ-B021",
+   "delivery",
+   "advanced",
+   "2026-11-01 13:00:00",
+   "520",
+   "answered"
+  ],
+  [
+   "REQ-B046",
+   "account",
+   "standard",
+   "2026-10-29 14:00:00",
+   "805",
+   "answered"
+  ],
+  [
+   "REQ-B071",
+   "product",
+   "standard",
+   "2026-10-26 15:00:00",
+   "450",
+   "answered"
+  ]
+ ],
+ "trafficCounts": [
+  [
+   "billing",
+   "20",
+   "40",
+   "0.20",
+   "0.40",
+   "+0.20"
+  ],
+  [
+   "delivery",
+   "25",
+   "20",
+   "0.25",
+   "0.20",
+   "-0.05"
+  ],
+  [
+   "account",
+   "25",
+   "15",
+   "0.25",
+   "0.15",
+   "-0.10"
+  ],
+  [
+   "product",
+   "20",
+   "15",
+   "0.20",
+   "0.15",
+   "-0.05"
+  ],
+  [
+   "other",
+   "10",
+   "10",
+   "0.10",
+   "0.10",
+   "0"
+  ]
+ ]
+}
